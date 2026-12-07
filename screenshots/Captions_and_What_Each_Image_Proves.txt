@@ -1,0 +1,51 @@
+Report_Images/01_Flight_Search_EWR_to_JFK.png
+Caption: Flight search: EWR to JFK.
+What this screenshot proves: Filtering by departure and arrival airports returns the matching flight UA101.
+
+Optional_Before_Images/02a_Passenger_Registration_Input.png
+Caption: Passenger registration: input.
+What this screenshot proves: The passenger registration form accepts the displayed values; this image alone does not prove insertion.
+
+Report_Images/02_Passenger_Added_1007.png
+Caption: Passenger registration: saved result.
+What this screenshot proves: Passenger 1007 was successfully inserted and appears in the passenger list.
+
+Optional_Before_Images/03a_Contact_Update_Input.png
+Caption: Contact update: input.
+What this screenshot proves: The form contains the proposed contact update for passenger 1007; it does not yet prove a saved update.
+
+Report_Images/03_Passenger_Contact_Updated.png
+Caption: Contact update: saved result.
+What this screenshot proves: Passenger 1007’s contact details were successfully updated and are visible in the saved record.
+
+Optional_Before_Images/04a_Ticket_Creation_Input.png
+Caption: Ticket creation: input.
+What this screenshot proves: The ticket form specifies the passenger, flight, seat and class; this image alone does not prove ticket creation.
+
+Report_Images/04_Ticket_Added_3010_Seat_20A.png
+Caption: Ticket creation: saved result.
+What this screenshot proves: Ticket 3010 was successfully created for passenger 1007 on flight UA101 with seat 20A.
+
+Optional_Before_Images/05a_Seat_Change_Input.png
+Caption: Seat change: input.
+What this screenshot proves: The requested seat is 20B while the existing ticket still shows 20A; this is before the update.
+
+Report_Images/05_Ticket_Seat_Updated_to_20B.png
+Caption: Seat change: saved result.
+What this screenshot proves: Ticket 3010’s seat was successfully changed from 20A to 20B.
+
+Optional_Before_Images/06a_Ticket_Deletion_Confirmation.png
+Caption: Ticket deletion: confirmation.
+What this screenshot proves: Ticket 3010 was selected and deletion confirmed; this image alone does not prove deletion.
+
+Report_Images/06_Ticket_Deleted_3010.png
+Caption: Ticket deletion: saved result.
+What this screenshot proves: Ticket 3010 was successfully deleted; the list returns to the five original tickets.
+
+Report_Images/07_Normalized_Aircraft_Table.png
+Caption: Normalized AIRCRAFT relation.
+What this screenshot proves: The implemented Aircraft table has the normalized columns Aircraft_ID, Model and Seating_Capacity.
+
+Report_Images/08_Aircraft_Model_Table.png
+Caption: Normalized AIRCRAFT_MODEL relation.
+What this screenshot proves: The separate Aircraft_Model table stores Model and Manufacturer, consistent with the normalization decomposition.
