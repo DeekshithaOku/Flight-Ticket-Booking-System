@@ -1,0 +1,7 @@
+**/config.local.php
+.env
+.env.*
+.DS_Store
+**/.DS_Store
+*.log
+.vscode/
